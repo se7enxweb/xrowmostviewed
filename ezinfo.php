@@ -27,7 +27,7 @@ class xrowmostviewedInfo
     static function info()
     {
         return array( 'Name' => 'Extension xrow Most Viewed',
-                      'Version' => '1.2',
+                      'Version' => '1.3',
                       'Official status' => 'Approved',
                       'Copyright' => 'Copyright (C) 2010-2012 xrow GmbH',
                       'License' => 'GNU General Public License v2.0'

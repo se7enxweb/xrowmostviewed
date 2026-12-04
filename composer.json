@@ -1,6 +1,6 @@
 {
-    "name": "xrow/xrowmostviewed-ls",
-    "description": "Track impressions and views in eZ Publish.",
+    "name": "se7enxweb/xrowmostviewed",
+    "description": "Tracks views of Exponential content and lists the most viewed objects.",
     "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
